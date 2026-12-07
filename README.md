@@ -34,12 +34,7 @@ Low-fidelity wireframes made in Figma (gray boxes only, no colors yet):
 - Home / Browse
 - Recipe Detail
 
-Figma file: <paste your Figma link here>
-
-The wireframe screens are also in the `/wireframes` folder as images/SVG.
-
-## What's next
-Week 2 onwards: visual design, prototype and testing.
+Figma file: https://shorturl.at/RB3Gq
 
 ## Tools
 Figma
